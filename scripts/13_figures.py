@@ -78,14 +78,17 @@ def fig1_forest_plot():
     colors = [CLASS_COLOR.get(class_map.get(str(r["pt"]).upper(), "Pharmacological"), "#2166AC")
               for _, r in df.iterrows()]
     edgecols = ["#333333" if c == "#FFFFFF" else "white" for c in colors]
+    # Open (white-filled) markers need a visible interval: reusing the fill
+    # colour would draw the CI white on white.
+    linecols = ["#333333" if c == "#FFFFFF" else c for c in colors]
 
     # Plot CIs
     for i, (_, r) in enumerate(df.iterrows()):
         upper_cap = min(r["ror_upper95"], r["ror"] * 3) if r["ror_upper95"] > r["ror"] * 3 else r["ror_upper95"]
         ax.plot([r["ror_lower95"], upper_cap], [i, i],
-                color=colors[i], linewidth=1.2, solid_capstyle="round")
+                color=linecols[i], linewidth=1.2, solid_capstyle="round")
         if r["ror_upper95"] > upper_cap:
-            ax.annotate(">", xy=(upper_cap, i), fontsize=7, color=colors[i],
+            ax.annotate(">", xy=(upper_cap, i), fontsize=7, color=linecols[i],
                         ha="left", va="center")
 
     # Plot point estimates
