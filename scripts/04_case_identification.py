@@ -339,7 +339,7 @@ def main():
 
     print("=" * 70)
     print("  FAERS Case Identification")
-    print("  Project 48: Cobenfy Pharmacovigilance")
+    print("  Cobenfy Pharmacovigilance")
     print("=" * 70)
 
     if not DB_PATH.exists():

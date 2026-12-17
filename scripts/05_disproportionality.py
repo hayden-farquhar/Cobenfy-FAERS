@@ -4,7 +4,7 @@ Script 05: Disproportionality Analysis — PRR, ROR, EBGM, BCPNN/IC.
 Computes four standard pharmacovigilance signal detection metrics for
 xanomeline-trospium (Cobenfy) against the full FAERS reference set.
 
-Methods (adapted from Project 14, cross-validated against openEBGM):
+Methods (cross-validated against openEBGM):
     1. PRR  — Proportional Reporting Ratio (Evans et al. 2001)
     2. ROR  — Reporting Odds Ratio
     3. EBGM — Empirical Bayesian Geometric Mean / MGPS (DuMouchel 1999)

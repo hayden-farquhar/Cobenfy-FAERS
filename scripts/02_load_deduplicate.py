@@ -350,7 +350,7 @@ def main():
 
     print("=" * 70)
     print("  FAERS DuckDB Loader and Deduplicator")
-    print("  Project 48: Cobenfy Pharmacovigilance")
+    print("  Cobenfy Pharmacovigilance")
     print("=" * 70)
 
     # Check for parsed CSVs

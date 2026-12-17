@@ -5,8 +5,8 @@ Downloads FDA FAERS quarterly ASCII zip files from Q4 2024 to Q1 2026
 (covering ~18 months post-approval of Cobenfy, September 2024).
 Extracts all 7 data tables: DEMO, DRUG, REAC, OUTC, INDI, THER, RPSR.
 
-Adapted from Project 41 (07_faers_download.py) but expanded to extract
-all tables (not just DRUG/REAC) and targeted to the post-approval window.
+Expanded beyond DRUG/REAC to all seven tables and targeted to the
+post-approval window.
 
 Usage:
     cd "48 Cobenfy FAERS"
@@ -257,7 +257,7 @@ def extract_all_tables(zip_path: Path, year: int, quarter: int) -> dict[str, boo
 def main():
     print("=" * 70)
     print("  FAERS Quarterly Data Download & Extraction")
-    print("  Project 48: Cobenfy Pharmacovigilance")
+    print("  Cobenfy Pharmacovigilance")
     print("  Quarters: Q4 2024 – Q1 2026")
     print("=" * 70)
 
